@@ -1,0 +1,590 @@
+[
+ {
+  "key": "symbol",
+  "label": "Symbol",
+  "group": "Identity",
+  "format": "text"
+ },
+ {
+  "key": "company_name",
+  "label": "Company",
+  "group": "Identity",
+  "format": "text"
+ },
+ {
+  "key": "industry",
+  "label": "Industry",
+  "group": "Identity",
+  "format": "text"
+ },
+ {
+  "key": "listing_date",
+  "label": "Listed",
+  "group": "Identity",
+  "format": "date"
+ },
+ {
+  "key": "listing_year",
+  "label": "Year",
+  "group": "Identity",
+  "format": "year"
+ },
+ {
+  "key": "ipo_start",
+  "label": "Issue open",
+  "group": "Identity",
+  "format": "date"
+ },
+ {
+  "key": "ipo_end",
+  "label": "Issue close",
+  "group": "Identity",
+  "format": "date"
+ },
+ {
+  "key": "isin",
+  "label": "ISIN",
+  "group": "Identity",
+  "format": "text"
+ },
+ {
+  "key": "listing_gain_pct",
+  "label": "Listing gain %",
+  "group": "Listing",
+  "format": "pct"
+ },
+ {
+  "key": "listing_day_close_gain_pct",
+  "label": "Day-1 close %",
+  "group": "Listing",
+  "format": "pct"
+ },
+ {
+  "key": "listing_day_swing_pct",
+  "label": "Day-1 swing %",
+  "group": "Listing",
+  "format": "pct"
+ },
+ {
+  "key": "list_open",
+  "label": "Listing open",
+  "group": "Listing",
+  "format": "rs"
+ },
+ {
+  "key": "list_high",
+  "label": "Day-1 high",
+  "group": "Listing",
+  "format": "rs"
+ },
+ {
+  "key": "list_low",
+  "label": "Day-1 low",
+  "group": "Listing",
+  "format": "rs"
+ },
+ {
+  "key": "list_close",
+  "label": "Day-1 close",
+  "group": "Listing",
+  "format": "rs"
+ },
+ {
+  "key": "list_volume",
+  "label": "Day-1 volume",
+  "group": "Listing",
+  "format": "num"
+ },
+ {
+  "key": "list_deliv_pct",
+  "label": "Day-1 delivery %",
+  "group": "Listing",
+  "format": "pct"
+ },
+ {
+  "key": "issue_price",
+  "label": "Issue price",
+  "group": "Issue",
+  "format": "rs"
+ },
+ {
+  "key": "price_band",
+  "label": "Price band",
+  "group": "Issue",
+  "format": "text"
+ },
+ {
+  "key": "face_value",
+  "label": "Face value",
+  "group": "Issue",
+  "format": "rs"
+ },
+ {
+  "key": "lot_size",
+  "label": "Lot size",
+  "group": "Issue",
+  "format": "num"
+ },
+ {
+  "key": "total_issue_size_cr",
+  "label": "Issue size (Cr)",
+  "group": "Issue",
+  "format": "cr"
+ },
+ {
+  "key": "fresh_issue_cr",
+  "label": "Fresh issue (Cr)",
+  "group": "Issue",
+  "format": "cr"
+ },
+ {
+  "key": "ofs_cr",
+  "label": "OFS (Cr)",
+  "group": "Issue",
+  "format": "cr"
+ },
+ {
+  "key": "fresh_pct_of_issue",
+  "label": "Fresh %",
+  "group": "Issue",
+  "format": "pct"
+ },
+ {
+  "key": "ofs_pct_of_issue",
+  "label": "OFS %",
+  "group": "Issue",
+  "format": "pct"
+ },
+ {
+  "key": "anchor_amount_cr",
+  "label": "Anchor (Cr)",
+  "group": "Issue",
+  "format": "cr"
+ },
+ {
+  "key": "issue_expenses_cr",
+  "label": "Issue expenses (Cr)",
+  "group": "Issue",
+  "format": "cr"
+ },
+ {
+  "key": "nse_issue_type",
+  "label": "Issue type",
+  "group": "Issue",
+  "format": "text"
+ },
+ {
+  "key": "sub_total_x_allexch",
+  "label": "Subscription x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_total_x_ex_anchor",
+  "label": "Subscription x (ex-anchor)",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_qib_x",
+  "label": "QIB x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_qib_fii_x",
+  "label": "FII x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_qib_mf_x",
+  "label": "Mutual fund x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_qib_dfi_x",
+  "label": "DFI x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_nii_x",
+  "label": "NII x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_nii_big_x",
+  "label": "NII >10L x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_nii_small_x",
+  "label": "NII 2-10L x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_retail_x",
+  "label": "Retail x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_employee_x",
+  "label": "Employee x",
+  "group": "Subscription",
+  "format": "x"
+ },
+ {
+  "key": "sub_is_final",
+  "label": "Book final",
+  "group": "Subscription",
+  "format": "bool"
+ },
+ {
+  "key": "revenue_fy_latest_cr",
+  "label": "Revenue (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "revenue_fy_prior_cr",
+  "label": "Revenue prior (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "revenue_growth_pct",
+  "label": "Revenue growth %",
+  "group": "Financials",
+  "format": "pct"
+ },
+ {
+  "key": "pat_fy_latest_cr",
+  "label": "PAT (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "pat_fy_prior_cr",
+  "label": "PAT prior (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "pat_growth_pct",
+  "label": "PAT growth %",
+  "group": "Financials",
+  "format": "pct"
+ },
+ {
+  "key": "pat_margin_pct",
+  "label": "PAT margin %",
+  "group": "Financials",
+  "format": "pct"
+ },
+ {
+  "key": "is_lossmaking",
+  "label": "Loss-making",
+  "group": "Financials",
+  "format": "bool"
+ },
+ {
+  "key": "assets_fy_latest_cr",
+  "label": "Assets (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "assets_fy_prior_cr",
+  "label": "Assets prior (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "networth_fy_latest_cr",
+  "label": "Net worth (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "networth_fy_prior_cr",
+  "label": "Net worth prior (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "borrowing_fy_latest_cr",
+  "label": "Borrowings (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "borrowing_fy_prior_cr",
+  "label": "Borrowings prior (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "reserves_fy_latest_cr",
+  "label": "Reserves (Cr)",
+  "group": "Financials",
+  "format": "cr"
+ },
+ {
+  "key": "fy_latest_label",
+  "label": "FY end",
+  "group": "Financials",
+  "format": "text"
+ },
+ {
+  "key": "pe_post",
+  "label": "P/E post",
+  "group": "Valuation",
+  "format": "x"
+ },
+ {
+  "key": "pe_pre",
+  "label": "P/E pre",
+  "group": "Valuation",
+  "format": "x"
+ },
+ {
+  "key": "eps_post",
+  "label": "EPS post",
+  "group": "Valuation",
+  "format": "rs"
+ },
+ {
+  "key": "eps_pre",
+  "label": "EPS pre",
+  "group": "Valuation",
+  "format": "rs"
+ },
+ {
+  "key": "mcap_at_offer_post",
+  "label": "M-cap at offer (Cr)",
+  "group": "Valuation",
+  "format": "cr"
+ },
+ {
+  "key": "mcap_to_revenue",
+  "label": "M-cap / revenue",
+  "group": "Valuation",
+  "format": "x"
+ },
+ {
+  "key": "issue_size_to_revenue",
+  "label": "Issue / revenue",
+  "group": "Valuation",
+  "format": "x"
+ },
+ {
+  "key": "kpi_roe",
+  "label": "ROE %",
+  "group": "Valuation",
+  "format": "pct"
+ },
+ {
+  "key": "kpi_roce",
+  "label": "ROCE %",
+  "group": "Valuation",
+  "format": "pct"
+ },
+ {
+  "key": "kpi_ronw",
+  "label": "RoNW %",
+  "group": "Valuation",
+  "format": "pct"
+ },
+ {
+  "key": "kpi_debt_equity",
+  "label": "Debt / equity",
+  "group": "Valuation",
+  "format": "x"
+ },
+ {
+  "key": "kpi_pb",
+  "label": "P / B",
+  "group": "Valuation",
+  "format": "x"
+ },
+ {
+  "key": "kpi_ebitda_margin",
+  "label": "EBITDA margin %",
+  "group": "Valuation",
+  "format": "pct"
+ },
+ {
+  "key": "kpi_nav",
+  "label": "NAV",
+  "group": "Valuation",
+  "format": "rs"
+ },
+ {
+  "key": "shares_pre_issue",
+  "label": "Shares pre-issue",
+  "group": "Ownership",
+  "format": "num"
+ },
+ {
+  "key": "shares_post_issue",
+  "label": "Shares post-issue",
+  "group": "Ownership",
+  "format": "num"
+ },
+ {
+  "key": "equity_dilution_pct",
+  "label": "Dilution %",
+  "group": "Ownership",
+  "format": "pct"
+ },
+ {
+  "key": "promoter_pre_pct",
+  "label": "Promoter pre %",
+  "group": "Ownership",
+  "format": "pct"
+ },
+ {
+  "key": "promoter_post_pct",
+  "label": "Promoter post %",
+  "group": "Ownership",
+  "format": "pct"
+ },
+ {
+  "key": "promoter_stake_drop_pp",
+  "label": "Promoter drop pp",
+  "group": "Ownership",
+  "format": "pct"
+ },
+ {
+  "key": "ret_7d_vs_issue_pct",
+  "label": "7d vs issue %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "ret_1m_vs_issue_pct",
+  "label": "1m vs issue %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "ret_3m_vs_issue_pct",
+  "label": "3m vs issue %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "ret_6m_vs_issue_pct",
+  "label": "6m vs issue %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "ret_1y_vs_issue_pct",
+  "label": "1y vs issue %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "ret_7d_vs_listclose_pct",
+  "label": "7d vs list close %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "ret_1m_vs_listclose_pct",
+  "label": "1m vs list close %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "ret_3m_vs_listclose_pct",
+  "label": "3m vs list close %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "ret_6m_vs_listclose_pct",
+  "label": "6m vs list close %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "ret_1y_vs_listclose_pct",
+  "label": "1y vs list close %",
+  "group": "Returns",
+  "format": "pct"
+ },
+ {
+  "key": "registrar",
+  "label": "Registrar",
+  "group": "Advisors",
+  "format": "text"
+ },
+ {
+  "key": "nse_registrar",
+  "label": "Registrar (raw)",
+  "group": "Advisors",
+  "format": "text"
+ },
+ {
+  "key": "nse_brlm",
+  "label": "Lead managers",
+  "group": "Advisors",
+  "format": "text"
+ },
+ {
+  "key": "objects_text",
+  "label": "Use of proceeds",
+  "group": "Notes",
+  "format": "long"
+ },
+ {
+  "key": "sub_suspect",
+  "label": "Subscription suspect",
+  "group": "Notes",
+  "format": "bool"
+ },
+ {
+  "key": "cg_url",
+  "label": "Chittorgarh",
+  "group": "Notes",
+  "format": "url"
+ },
+ {
+  "key": "nse_rhp_url",
+  "label": "RHP",
+  "group": "Notes",
+  "format": "url"
+ },
+ {
+  "key": "ofs_bucket",
+  "label": "OFS bucket",
+  "group": "Buckets",
+  "format": "text"
+ },
+ {
+  "key": "sub_bucket",
+  "label": "Subscription bucket",
+  "group": "Buckets",
+  "format": "text"
+ },
+ {
+  "key": "size_bucket",
+  "label": "Issue size bucket",
+  "group": "Buckets",
+  "format": "text"
+ },
+ {
+  "key": "gain_bucket",
+  "label": "Listing gain bucket",
+  "group": "Buckets",
+  "format": "text"
+ }
+]

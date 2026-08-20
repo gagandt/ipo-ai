@@ -1,0 +1,30 @@
+{
+  "name": "ipo-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "data": "cd .. && ./.venv/bin/python src/export_web.py",
+    "deploy": "npm run build && vercel deploy --prod --yes",
+    "upcoming": "cd .. && ./.venv/bin/python src/fetch_upcoming.py"
+  },
+  "dependencies": {
+    "@tanstack/react-table": "^8.21.3",
+    "d3": "^7.9.0",
+    "next": "^16.3.1",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/d3": "^7.4.3",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.7.2"
+  }
+}

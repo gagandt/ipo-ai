@@ -1,0 +1,299 @@
+companyName,ipoEndDate,ipoStartDate,issuePrice,listingDate,priceRange,securityType,symbol,company,htmSym,linkRemovalDate,ipo_start,ipo_end,listing_date,company_name,is_sme
+,27-DEC-2022,23-DEC-2022,    94,04-JAN-2023,Rs.94 to Rs.99,EQ,RADIANTCMS,Radiant Cash Management Services Limited,radiantcms,30-DEC-2022,2022-12-23,2022-12-27,2023-01-04,Radiant Cash Management Services Limited,False
+,04-JAN-2023,30-DEC-2022,    65,12-JAN-2023,Rs.61 to Rs.65,BE,SAH,Sah Polymers Limited,sah,06-JAN-2023,2022-12-30,2023-01-04,2023-01-12,Sah Polymers Limited,False
+,03-MAR-2023,01-MAR-2023,   590,14-MAR-2023,Rs.560 to Rs.590,EQ,DIVGIITTS,Divgi TorqTransfer Systems Limited,divgiitts,05-MAR-2023,2023-03-01,2023-03-03,2023-03-14,Divgi TorqTransfer Systems Limited,False
+,15-MAR-2023,13-MAR-2023,   140,23-MAR-2023,Rs.133 to Rs.140,BE,GSLSU,Global Surfaces Limited,gslsu,17-MAR-2023,2023-03-13,2023-03-15,2023-03-23,Global Surfaces Limited,False
+,23-MAR-2023,20-MAR-2023,    35,03-APR-2023,Rs.33 to Rs.35,BE,USK,Udayshivakumar Infra Limited,usk,25-MAR-2023,2023-03-20,2023-03-23,2023-04-03,Udayshivakumar Infra Limited,False
+,06-APR-2023,03-APR-2023,   436,18-APR-2023,Rs.415 to Rs.436,EQ,AVALON,Avalon Technologies Limited,avalon,08-APR-2023,2023-04-03,2023-04-06,2023-04-18,Avalon Technologies Limited,False
+,27-APR-2023,25-APR-2023,  1080,09-MAY-2023,Rs.1026 to Rs.1080,EQ,MANKIND,Mankind Pharma Limited,mankind,01-MAY-2023,2023-04-25,2023-04-27,2023-05-09,Mankind Pharma Limited,False
+,08-JUN-2023,06-JUN-2023,   285,16-JUN-2023,Rs.270 to Rs.285,EQ,IKIO,IKIO Lighting Limited,ikio,10-JUN-2023,2023-06-06,2023-06-08,2023-06-16,IKIO Lighting Limited,False
+,23-JUN-2023,20-JUN-2023,   585,04-JUL-2023,Rs.555 to Rs.585,EQ,HMAAGRO,HMA Agro Industries Limited,hma,25-JUN-2023,2023-06-20,2023-06-23,2023-07-04,HMA Agro Industries Limited,False
+,30-JUN-2023,26-JUN-2023,   672,07-JUL-2023,Rs.638 to Rs.672,EQ,IDEAFORGE,Ideaforge Technology Limited,ideaforge,30-JUN-2023,2023-06-26,2023-06-30,2023-07-07,Ideaforge Technology Limited,False
+,30-JUN-2023,27-JUN-2023,   265,10-JUL-2023,Rs.250 to Rs.265,EQ,CYIENTDLM,Cyient DLM Limited,cyientdlm,03-JUL-2023,2023-06-27,2023-06-30,2023-07-10,Cyient DLM Limited,False
+,06-JUL-2023,04-JUL-2023,   317,14-JUL-2023,Rs.301 to Rs.317,EQ,SENCO,Senco Gold Limited,senco,07-JUL-2023,2023-07-04,2023-07-06,2023-07-14,Senco Gold Limited,False
+,14-JUL-2023,12-JUL-2023,    25,21-JUL-2023,Rs.23 to Rs.25,EQ,UTKARSHBNK,Utkarsh Small Finance Bank Limited,utkarshbnk,16-JUL-2023,2023-07-12,2023-07-14,2023-07-21,Utkarsh Small Finance Bank Limited,False
+,19-JUL-2023,17-JUL-2023,   500,27-JUL-2023,Rs.475 to Rs.500,EQ,NETWEB,Netweb Technologies India Limited,netweb,20-JUL-2023,2023-07-17,2023-07-19,2023-07-27,Netweb Technologies India Limited,False
+,28-JUL-2023,26-JUL-2023,   300,07-AUG-2023,Rs.285 to Rs.300,EQ,YATHARTH,Yatharth Hospital and Trauma Care Services Limited,yatharth,31-JUL-2023,2023-07-26,2023-07-28,2023-08-07,Yatharth Hospital and Trauma Care Services Limited,False
+,07-AUG-2023,03-AUG-2023,    57,16-AUG-2023,Rs.54 to Rs.57,EQ,SBFC,SBFC Finance Limited,sbfc,09-AUG-2023,2023-08-03,2023-08-07,2023-08-16,SBFC Finance Limited,False
+,08-AUG-2023,04-AUG-2023,   741,18-AUG-2023,Rs.705 to Rs.741,EQ,CONCORDBIO,Concord Biotech Limited,concordbio,10-AUG-2023,2023-08-04,2023-08-08,2023-08-18,Concord Biotech Limited,False
+,14-AUG-2023,10-AUG-2023,   197,23-AUG-2023,Rs.187 to Rs.197,EQ,TVSSCS,TVS Supply Chain Solutions Limited,tvsscs,16-AUG-2023,2023-08-10,2023-08-14,2023-08-23,TVS Supply Chain Solutions Limited,False
+,22-AUG-2023,18-AUG-2023,   166,29-AUG-2023,Rs.151 to Rs.166,BE,PYRAMID,Pyramid Technoplast Limited,pyramid,24-AUG-2023,2023-08-18,2023-08-22,2023-08-29,Pyramid Technoplast Limited,False
+,24-AUG-2023,22-AUG-2023,   108,31-AUG-2023,Rs.102 to Rs.108,EQ,AEROFLEX,Aeroflex Industries Limited,aeroflex,27-AUG-2023,2023-08-22,2023-08-24,2023-08-31,Aeroflex Industries Limited,False
+,28-AUG-2023,24-AUG-2023,    99,05-SEP-2023,Rs.94 to Rs.99,EQ,VPRPL,Vishnu Prakash R Punglia Limited,vprpl,30-AUG-2023,2023-08-24,2023-08-28,2023-09-05,Vishnu Prakash R Punglia Limited,False
+,06-SEP-2023,04-SEP-2023,    98,11-SEP-2023,Rs.93 to Rs.98,BE,RATNAVEER,Ratnaveer Precision Engineering Limited,ratnaveer,08-SEP-2023,2023-09-04,2023-09-06,2023-09-11,Ratnaveer Precision Engineering Limited,False
+,01-SEP-2023,30-AUG-2023,   441,11-SEP-2023,Rs.418 to Rs.441,EQ,RISHABH,Rishabh Instruments Limited,rishabh,03-SEP-2023,2023-08-30,2023-09-01,2023-09-11,Rishabh Instruments Limited,False
+,08-SEP-2023,06-SEP-2023,   735,18-SEP-2023,Rs.695 to Rs.735,EQ,JLHL,Jupiter Life Line Hospitals Limited,jlhl,10-SEP-2023,2023-09-06,2023-09-08,2023-09-18,Jupiter Life Line Hospitals Limited,False
+,15-SEP-2023,13-SEP-2023,  1035,20-SEP-2023,Rs.983 to Rs.1035,EQ,RRKABEL,R R Kabel Limited,rrkabel,17-SEP-2023,2023-09-13,2023-09-15,2023-09-20,R R Kabel Limited,False
+,12-SEP-2023,08-SEP-2023,   211,21-SEP-2023,Rs.200 to Rs.211,EQ,EMSLIMITED,EMS Limited,emslimited,14-SEP-2023,2023-09-08,2023-09-12,2023-09-21,EMS Limited,False
+,18-SEP-2023,14-SEP-2023,   164,22-SEP-2023,Rs.156 to Rs.164,EQ,ZAGGLE,Zaggle Prepaid Ocean Services Limited,zaggle,20-SEP-2023,2023-09-14,2023-09-18,2023-09-22,Zaggle Prepaid Ocean Services Limited,False
+,18-SEP-2023,14-SEP-2023,   126,22-SEP-2023,Rs.119 to Rs.126,EQ,SAMHI,SAMHI Hotels Limited,samhi,20-SEP-2023,2023-09-14,2023-09-18,2023-09-22,SAMHI Hotels Limited,False
+,22-SEP-2023,20-SEP-2023,   222,27-SEP-2023,Rs.210 to Rs.222,EQ,KALAMANDIR,Sai Silks (Kalamandir) Limited,kalamandir,24-SEP-2023,2023-09-20,2023-09-22,2023-09-27,Sai Silks (Kalamandir) Limited,False
+,22-SEP-2023,20-SEP-2023,   385,27-SEP-2023,Rs.366 to Rs.385,EQ,SIGNATURE,Signatureglobal (India) Limited,signature,24-SEP-2023,2023-09-20,2023-09-22,2023-09-27,Signatureglobal (India) Limited,False
+,20-SEP-2023,15-SEP-2023,   142,28-SEP-2023,Rs.135 to Rs.142,EQ,YATRA,Yatra Online Limited,yatra,22-SEP-2023,2023-09-15,2023-09-20,2023-09-28,Yatra Online Limited,False
+,26-SEP-2023,22-SEP-2023,   215,03-OCT-2023,Rs.204 to Rs.215,EQ,MVGJL,Manoj Vaibhav Gems N Jewellers Limited,mvgjl,28-SEP-2023,2023-09-22,2023-09-26,2023-10-03,Manoj Vaibhav Gems N Jewellers Limited,False
+,27-SEP-2023,25-SEP-2023,   119,03-OCT-2023,Rs.113 to Rs.119,EQ,JSWINFRA,JSW Infrastructure Limited,jswinfra,29-SEP-2023,2023-09-25,2023-09-27,2023-10-03,JSW Infrastructure Limited,False
+,27-SEP-2023,25-SEP-2023,   300,04-OCT-2023,Rs.280 to Rs.300,EQ,UDS,Updater Services Limited,uds,29-SEP-2023,2023-09-25,2023-09-27,2023-10-04,Updater Services Limited,False
+,03-OCT-2023,27-SEP-2023,   140,06-OCT-2023,Rs.133 to Rs.140,BE,VALIANTLAB,Valiant Laboratories Limited,valiantlab,05-OCT-2023,2023-09-27,2023-10-03,2023-10-06,Valiant Laboratories Limited,False
+,05-OCT-2023,29-SEP-2023,    54,12-OCT-2023,Rs.51 to Rs.54,BE,PLAZACABLE,Plaza Wires Limited,pwl,07-OCT-2023,2023-09-29,2023-10-05,2023-10-12,Plaza Wires Limited,False
+,20-OCT-2023,18-OCT-2023,   505,26-OCT-2023,Rs.480 to Rs.505,EQ,IRMENERGY,IRM ENERGY LIMITED,irmenergy,21-OCT-2023,2023-10-18,2023-10-20,2023-10-26,IRM ENERGY LIMITED,False
+,27-OCT-2023,25-OCT-2023,   346,01-NOV-2023,Rs.329 to Rs.346,EQ,BLUEJET,Blue Jet Healthcare Limited,bluejet,28-OCT-2023,2023-10-25,2023-10-27,2023-11-01,Blue Jet Healthcare Limited,False
+,01-NOV-2023,30-OCT-2023,   648,06-NOV-2023,Rs.617 to Rs.648,EQ,CELLO,Cello World Limited,cello,03-NOV-2023,2023-10-30,2023-11-01,2023-11-06,Cello World Limited,False
+,02-NOV-2023,31-OCT-2023,   324,07-NOV-2023,Rs.308 to Rs.324,EQ,HONASA,Honasa Consumer Limited,honasa,04-NOV-2023,2023-10-31,2023-11-02,2023-11-07,Honasa Consumer Limited,False
+,,,60.0,,₹57 to ₹60,BE,ESAFSFB,,,,2023-11-03,2023-11-07,2023-11-10,ESAF Small Finance Bank Limited,
+,09-NOV-2023,07-NOV-2023,   282,15-NOV-2023,Rs.268 to Rs.282,EQ,ASKAUTOLTD,ASK Automotive Limited,askauto,11-NOV-2023,2023-11-07,2023-11-09,2023-11-15,ASK Automotive Limited,False
+,24-NOV-2023,22-NOV-2023,   140,30-NOV-2023,Rs.133 to Rs.140,EQ,FEDFINA,Fedbank Financial Services Limited,fedfina,26-NOV-2023,2023-11-22,2023-11-24,2023-11-30,Fedbank Financial Services Limited,False
+,24-NOV-2023,22-NOV-2023,   500,30-NOV-2023,Rs.475 to Rs.500,EQ,TATATECH,Tata Technologies Limited,tatatech,26-NOV-2023,2023-11-22,2023-11-24,2023-11-30,Tata Technologies Limited,False
+,24-NOV-2023,22-NOV-2023,   169,30-NOV-2023,Rs.160 to Rs.169,EQ,GANDHAR,Gandhar Oil Refinery (India) Limited,gandhar,26-NOV-2023,2023-11-22,2023-11-24,2023-11-30,Gandhar Oil Refinery (India) Limited,False
+,24-NOV-2023,22-NOV-2023,   304,01-DEC-2023,Rs.288 to Rs.304,EQ,FLAIR,Flair Writing Industries Limited,flair,26-NOV-2023,2023-11-22,2023-11-24,2023-12-01,Flair Writing Industries Limited,False
+,15-DEC-2023,13-DEC-2023,   790,20-DEC-2023,Rs.750 to Rs.790,EQ,DOMS,DOMS Industries Limited,doms,17-DEC-2023,2023-12-13,2023-12-15,2023-12-20,DOMS Industries Limited,False
+,15-DEC-2023,13-DEC-2023,   493,20-DEC-2023,Rs.469 to Rs.493,EQ,INDIASHLTR,India Shelter Finance Corporation Limited,indiashltr,17-DEC-2023,2023-12-13,2023-12-15,2023-12-20,India Shelter Finance Corporation Limited,False
+,18-DEC-2023,14-DEC-2023,   660,21-DEC-2023,Rs.627 to Rs.660,EQ,INOXINDIA,INOX India Limited,inoxindia,20-DEC-2023,2023-12-14,2023-12-18,2023-12-21,INOX India Limited,False
+,20-DEC-2023,18-DEC-2023,   291,26-DEC-2023,Rs.277 to Rs.291,EQ,MUTHOOTMF,Muthoot Microfin Limited,mml,22-DEC-2023,2023-12-18,2023-12-20,2023-12-26,Muthoot Microfin Limited,False
+,20-DEC-2023,18-DEC-2023,    55,26-DEC-2023,Rs.52 to Rs.55,BE,MOTISONS,Motisons Jewellers Limited,motisons,22-DEC-2023,2023-12-18,2023-12-20,2023-12-26,Motisons Jewellers Limited,False
+,20-DEC-2023,18-DEC-2023,   360,26-DEC-2023,Rs.340 to Rs.360,EQ,SURAJEST,Suraj Estate Developers Limited,surajest,22-DEC-2023,2023-12-18,2023-12-20,2023-12-26,Suraj Estate Developers Limited,False
+,21-DEC-2023,19-DEC-2023,   850,27-DEC-2023,Rs.808 to Rs.850,EQ,HAPPYFORGE,Happy Forging Limited,happyforge,23-DEC-2023,2023-12-19,2023-12-21,2023-12-27,Happy Forging Limited,False
+,21-DEC-2023,19-DEC-2023,   280,27-DEC-2023,Rs.266 to Rs.280,EQ,MUFTI,Credo Brands Marketing Limited,mufti,23-DEC-2023,2023-12-19,2023-12-21,2023-12-27,Credo Brands Marketing Limited,False
+,21-DEC-2023,19-DEC-2023,   100,27-DEC-2023,Rs.95 to Rs.100,BE,RBZJEWEL,RBZ Jewellers Limited,rbzjewel,23-DEC-2023,2023-12-19,2023-12-21,2023-12-27,RBZ Jewellers Limited,False
+,22-DEC-2023,20-DEC-2023,   524,28-DEC-2023,Rs.499 to Rs.524,EQ,AZAD,Azad Engineering Limited,azad,24-DEC-2023,2023-12-20,2023-12-22,2023-12-28,Azad Engineering Limited,False
+,26-DEC-2023,21-DEC-2023,   448,29-DEC-2023,Rs.426 to Rs.448,EQ,INNOVACAP,Innova Captab Limited,innovacap,28-DEC-2023,2023-12-21,2023-12-26,2023-12-29,Innova Captab Limited,False
+,11-JAN-2024,09-JAN-2024,   331,16-JAN-2024,Rs.315 to Rs.331,EQ,JYOTICNC,Jyoti CNC Automation Limited,jyoticnc,13-JAN-2024,2024-01-09,2024-01-11,2024-01-16,Jyoti CNC Automation Limited,False
+,17-JAN-2024,15-JAN-2024,   418,23-JAN-2024,Rs.397 to Rs.418,EQ,MEDIASSIST,Medi Assist Healthcare Services Limited,mediassist,19-JAN-2024,2024-01-15,2024-01-17,2024-01-23,Medi Assist Healthcare Services Limited,False
+,24-JAN-2024,19-JAN-2024,   230,30-JAN-2024,Rs.218 to Rs.230,EQ,EPACK,EPACK Durable Limited,epack,25-JAN-2024,2024-01-19,2024-01-24,2024-01-30,EPACK Durable Limited,False
+,25-JAN-2024,23-JAN-2024,    41,31-JAN-2024,Rs.39 to Rs.41,BE,NOVAAGRI,Nova Agritech Limited,novaagri,27-JAN-2024,2024-01-23,2024-01-25,2024-01-31,Nova Agritech Limited,False
+,01-FEB-2024,30-JAN-2024,   135,06-FEB-2024,Rs.129 to Rs.135,EQ,BLSE,BLS E- Services Limited,blse,03-FEB-2024,2024-01-30,2024-02-01,2024-02-06,BLS E- Services Limited,False
+,07-FEB-2024,05-FEB-2024,   155,12-FEB-2024,Rs.147 to Rs.155,EQ,PARKHOTELS,Apeejay Surrendra Park Hotels Limited,parkhotels,09-FEB-2024,2024-02-05,2024-02-07,2024-02-12,Apeejay Surrendra Park Hotels Limited,False
+,09-FEB-2024,07-FEB-2024,   468,14-FEB-2024,Rs.445 to Rs.468,EQ,CAPITALSFB,Capital Small Finance Bank Limited,capitalsfb,11-FEB-2024,2024-02-07,2024-02-09,2024-02-14,Capital Small Finance Bank Limited,False
+,09-FEB-2024,07-FEB-2024,   414,14-FEB-2024,Rs.393 to Rs.414,EQ,JSFB,Jana Small Finance Bank Limited,jsfb,11-FEB-2024,2024-02-07,2024-02-09,2024-02-14,Jana Small Finance Bank Limited,False
+,09-FEB-2024,07-FEB-2024,   311,14-FEB-2024,Rs.295 to Rs.311,EQ,RPTECH,Rashi Peripherals Limited,rptech,11-FEB-2024,2024-02-07,2024-02-09,2024-02-14,Rashi Peripherals Limited,False
+,13-FEB-2024,09-FEB-2024,  1258,16-FEB-2024,Rs.1195 to Rs.1258,EQ,ENTERO,Entero Healthcare Solutions Limited,entero,15-FEB-2024,2024-02-09,2024-02-13,2024-02-16,Entero Healthcare Solutions Limited,False
+,15-FEB-2024,13-FEB-2024,   151,20-FEB-2024,Rs.141 to Rs.151,BE,VSTL,Vibhor Steel Tubes Limited,vstl,17-FEB-2024,2024-02-13,2024-02-15,2024-02-20,Vibhor Steel Tubes Limited,False
+,23-FEB-2024,21-FEB-2024,   360,28-FEB-2024,Rs.342 to Rs.360,EQ,JUNIPER,Juniper Hotels Limited,juniper,25-FEB-2024,2024-02-21,2024-02-23,2024-02-28,Juniper Hotels Limited,False
+,26-FEB-2024,22-FEB-2024,   186,29-FEB-2024,Rs.177 to Rs.186,EQ,GPTHEALTH,GPT Healthcare Limited,gpthealth,28-FEB-2024,2024-02-22,2024-02-26,2024-02-29,GPT Healthcare Limited,False
+,29-FEB-2024,27-FEB-2024,   171,05-MAR-2024,Rs.162 to Rs.171,BE,PLATIND,Platinum Industries Limited,platinum,02-MAR-2024,2024-02-27,2024-02-29,2024-03-05,Platinum Industries Limited,False
+,29-FEB-2024,27-FEB-2024,   142,05-MAR-2024,Rs.135 to Rs.142,EQ,EXICOM,Exicom Telesystems Limited,exicom,02-MAR-2024,2024-02-27,2024-02-29,2024-03-05,Exicom Telesystems Limited,False
+,04-MAR-2024,29-FEB-2024,    28,07-MAR-2024,Rs.26 to Rs.28,BE,MUKKA,Mukka Proteins Limited,mukka,06-MAR-2024,2024-02-29,2024-03-04,2024-03-07,Mukka Proteins Limited,False
+,06-MAR-2024,04-MAR-2024,   288,12-MAR-2024,Rs.270 to Rs.288,EQ,RKSWAMY,R K Swamy Limited,rkswamy,08-MAR-2024,2024-03-04,2024-03-06,2024-03-12,R K Swamy Limited,False
+,07-MAR-2024,05-MAR-2024,   221,13-MAR-2024,Rs.210 to Rs.221,EQ,JGCHEM,J G Chemicals Limited,jgchem,09-MAR-2024,2024-03-05,2024-03-07,2024-03-13,J G Chemicals Limited,False
+,11-MAR-2024,06-MAR-2024,   401,14-MAR-2024,Rs.381 to Rs.401,EQ,GOPAL,Gopal Snacks Limited,gopalsnack,13-MAR-2024,2024-03-06,2024-03-11,2024-03-14,Gopal Snacks Limited,False
+,14-MAR-2024,12-MAR-2024,   295,19-MAR-2024,Rs.280 to Rs.295,EQ,PVSL,Popular Vehicles and Services Limited,pvsl,16-MAR-2024,2024-03-12,2024-03-14,2024-03-19,Popular Vehicles and Services Limited,False
+,18-MAR-2024,14-MAR-2024,   715,21-MAR-2024,Rs.680 to Rs.715,EQ,KRYSTAL,Krystal Integrated Services Limited,krystal,20-MAR-2024,2024-03-14,2024-03-18,2024-03-21,Krystal Integrated Services Limited,False
+,28-MAR-2024,26-MAR-2024,   210,03-APR-2024,Rs.200 to Rs.210,BE,SRM,SRM Contractors Limited,srm,29-MAR-2024,2024-03-26,2024-03-28,2024-04-03,SRM Contractors Limited,False
+,05-APR-2024,03-APR-2024,   570,12-APR-2024,Rs.542 to Rs.570,EQ,BHARTIHEXA,Bharti Hexacom Limited,bhartihexa,07-APR-2024,2024-04-03,2024-04-05,2024-04-12,Bharti Hexacom Limited,False
+,25-APR-2024,23-APR-2024,   415,30-APR-2024,Rs.395 to Rs.415,EQ,JNKINDIA,JNK India Limited,jnkindia,29-APR-2024,2024-04-23,2024-04-25,2024-04-30,JNK India Limited,False
+,08-MAY-2024,06-MAY-2024,   452,13-MAY-2024,Rs.430 to Rs.452,EQ,INDGN,Indegene Limited,indgn,10-MAY-2024,2024-05-06,2024-05-08,2024-05-13,Indegene Limited,False
+,10-MAY-2024,08-MAY-2024,   315,15-MAY-2024,Rs.300 to Rs.315,EQ,AADHARHFC,Aadhar Housing Finance Limited,aadharhfc,12-MAY-2024,2024-05-08,2024-05-10,2024-05-15,Aadhar Housing Finance Limited,False
+,10-MAY-2024,08-MAY-2024,   920,15-MAY-2024,Rs.875 to Rs.920,EQ,TBOTEK,TBO Tek Limited,tbotek,12-MAY-2024,2024-05-08,2024-05-10,2024-05-15,TBO Tek Limited,False
+,17-MAY-2024,15-MAY-2024,   272,23-MAY-2024,Rs.258 to Rs.272,EQ,GODIGIT,Go Digit General Insurance Limited,godigit,20-MAY-2024,2024-05-15,2024-05-17,2024-05-23,Go Digit General Insurance Limited,False
+,27-MAY-2024,22-MAY-2024,   383,30-MAY-2024,Rs.364 to Rs.383,EQ,AWFIS,Awfis Space Solutions Limited,awfis,29-MAY-2024,2024-05-22,2024-05-27,2024-05-30,Awfis Space Solutions Limited,False
+,05-JUN-2024,03-JUN-2024,   136,10-JUN-2024,Rs.129 to Rs.136,EQ,KRONOX,Kronox Lab SciencesLimited,kronox,07-JUN-2024,2024-06-03,2024-06-05,2024-06-10,Kronox Lab SciencesLimited,False
+,12-JUN-2024,10-JUN-2024,    93,18-JUN-2024,Rs.88 to Rs.93,EQ,IXIGO,Le Travenues Technology Limited,ixigo,14-JUN-2024,2024-06-10,2024-06-12,2024-06-18,Le Travenues Technology Limited,False
+,21-JUN-2024,19-JUN-2024,   203,26-JUN-2024,Rs.193 to Rs.203,EQ,DEEDEV,DEE Development Engineers Limited,deedev,24-JUN-2024,2024-06-19,2024-06-21,2024-06-26,DEE Development Engineers Limited,False
+,,,120.0,,₹114 to ₹120,EQ,AFIL,,,,2024-06-19,2024-06-21,2024-06-26,Akme Fintrade (India) Limited,
+,25-JUN-2024,21-JUN-2024,   369,28-JUN-2024,Rs.351 to Rs.369,EQ,STANLEY,Stanley Lifestyles Limited,stanley,27-JUN-2024,2024-06-21,2024-06-25,2024-06-28,Stanley Lifestyles Limited,False
+,27-JUN-2024,25-JUN-2024,   281,02-JUL-2024,Rs.267 to Rs.281,EQ,ABDL,Allied Blenders and Distillers Limited,abdl,30-JUN-2024,2024-06-25,2024-06-27,2024-07-02,Allied Blenders and Distillers Limited,False
+,28-JUN-2024,26-JUN-2024,   207,03-JUL-2024,Rs.195 to Rs.207,BE,VRAJ,Vraj Iron and Steel Limited,vraj,30-JUN-2024,2024-06-26,2024-06-28,2024-07-03,Vraj Iron and Steel Limited,False
+,05-JUL-2024,03-JUL-2024,  1008,10-JUL-2024,Rs.960 to Rs.1008,EQ,EMCURE,Emcure Pharmaceuticals Limited,emcure,06-JUL-2024,2024-07-03,2024-07-05,2024-07-10,Emcure Pharmaceuticals Limited,False
+,05-JUL-2024,03-JUL-2024,   256,10-JUL-2024,Rs.243 to Rs.256,EQ,BANSALWIRE,Bansal Wire Industries Limited,bansalwire,06-JUL-2024,2024-07-03,2024-07-05,2024-07-10,Bansal Wire Industries Limited,False
+,23-JUL-2024,19-JUL-2024,    95,26-JUL-2024,Rs.90 to Rs.95,EQ,SANSTAR,Sanstar Limited,sanstar,25-JUL-2024,2024-07-19,2024-07-23,2024-07-26,Sanstar Limited,False
+,01-AUG-2024,30-JUL-2024,   679,06-AUG-2024,Rs.646 to Rs.679,EQ,AKUMS,Akums Drugs and Pharmaceuticals Limited,akums,03-AUG-2024,2024-07-30,2024-08-01,2024-08-06,Akums Drugs and Pharmaceuticals Limited,False
+,05-AUG-2024,01-AUG-2024,   401,08-AUG-2024,Rs.380 to Rs.401,EQ,CEIGALL,Ceigall India Limited,ceigall,07-AUG-2024,2024-08-01,2024-08-05,2024-08-08,Ceigall India Limited,False
+,06-AUG-2024,02-AUG-2024,    76,09-AUG-2024,Rs.72 to Rs.76,EQ,OLAELEC,Ola Electric Mobility Limited,olaelec,08-AUG-2024,2024-08-02,2024-08-06,2024-08-09,Ola Electric Mobility Limited,False
+,08-AUG-2024,06-AUG-2024,   465,13-AUG-2024,Rs.440 to Rs.465,EQ,FIRSTCRY,Brainbees Solutions Limited,firstcry,10-AUG-2024,2024-08-06,2024-08-08,2024-08-13,Brainbees Solutions Limited,False
+,08-AUG-2024,06-AUG-2024,   108,13-AUG-2024,Rs.102 to Rs.108,EQ,UNIECOM,Unicommerce eSolutions Limited,uniecom,10-AUG-2024,2024-08-06,2024-08-08,2024-08-13,Unicommerce eSolutions Limited,False
+,14-AUG-2024,12-AUG-2024,   160,20-AUG-2024,Rs.152 to Rs.160,BE,SSDL,Saraswati Saree Depot Limited,ssdl,16-AUG-2024,2024-08-12,2024-08-14,2024-08-20,Saraswati Saree Depot Limited,False
+,21-AUG-2024,19-AUG-2024,   900,26-AUG-2024,Rs.850 to Rs.900,EQ,INTERARCH,Interarch Building Products Limited,interarch,23-AUG-2024,2024-08-19,2024-08-21,2024-08-26,Interarch Building Products Limited,False
+,23-AUG-2024,21-AUG-2024,   206,28-AUG-2024,Rs.195 to Rs.206,BE,ORIENTTECH,Orient Technologies Limited,orienttech,25-AUG-2024,2024-08-21,2024-08-23,2024-08-28,Orient Technologies Limited,False
+,29-AUG-2024,27-AUG-2024,   450,03-SEP-2024,Rs.427 to Rs.450,EQ,PREMIERENE,Premier Energies Limited,premierene,31-AUG-2024,2024-08-27,2024-08-29,2024-09-03,Premier Energies Limited,False
+,30-AUG-2024,28-AUG-2024,   334,04-SEP-2024,Rs.318 to Rs.334,EQ,ECOSMOBLTY,Ecos (India) Mobility & Hospitality Limited,ecosmoblty,31-AUG-2024,2024-08-28,2024-08-30,2024-09-04,Ecos (India) Mobility & Hospitality Limited,False
+,03-SEP-2024,30-AUG-2024,   389,06-SEP-2024,Rs.370 to Rs.389,EQ,STYLEBAAZA,Baazar Style Retail Limited,stylebaaza,05-SEP-2024,2024-08-30,2024-09-03,2024-09-06,Baazar Style Retail Limited,False
+,04-SEP-2024,02-SEP-2024,   529,09-SEP-2024,Rs.503 to Rs.529,BE,GALAPREC,Gala Precision Engineering Limited,galaprec,05-SEP-2024,2024-09-02,2024-09-04,2024-09-09,Gala Precision Engineering Limited,False
+,09-SEP-2024,05-SEP-2024,    83,12-SEP-2024,Rs.78 to Rs.83,BE,BALAJEE,Shree Tirupati Balajee Agro Trading Company Limited,balajee,11-SEP-2024,2024-09-05,2024-09-09,2024-09-12,Shree Tirupati Balajee Agro Trading Company Limited,False
+,11-SEP-2024,09-SEP-2024,   226,16-SEP-2024,Rs.215 to Rs.226,BE,TOLINS,Tolins Tyres Limited,tolins,13-SEP-2024,2024-09-09,2024-09-11,2024-09-16,Tolins Tyres Limited,False
+,11-SEP-2024,09-SEP-2024,    70,16-SEP-2024,Rs.66 to Rs.70,EQ,BAJAJHFL,Bajaj Housing Finance Limited,bajajhfl,13-SEP-2024,2024-09-09,2024-09-11,2024-09-16,Bajaj Housing Finance Limited,False
+,11-SEP-2024,09-SEP-2024,   240,16-SEP-2024,Rs.228 to Rs.240,EQ,KROSS,Kross Limited,kross,13-SEP-2024,2024-09-09,2024-09-11,2024-09-16,Kross Limited,False
+,12-SEP-2024,10-SEP-2024,   480,17-SEP-2024,Rs.456 to Rs.480,EQ,PNGJL,P N Gadgil Jewellers Limited,pngjl,14-SEP-2024,2024-09-10,2024-09-12,2024-09-17,P N Gadgil Jewellers Limited,False
+,19-SEP-2024,16-SEP-2024,   128,24-SEP-2024,Rs.121 to Rs.128,EQ,ARKADE,Arkade Developers Limited,arkade,21-SEP-2024,2024-09-16,2024-09-19,2024-09-24,Arkade Developers Limited,False
+,19-SEP-2024,13-SEP-2024,   172,24-SEP-2024,Rs.163 to Rs.172,EQ,WCIL,Western Carriers (India) Limited,wcil,20-SEP-2024,2024-09-13,2024-09-19,2024-09-24,Western Carriers (India) Limited,False
+,,,263.0,,₹249 to ₹263,EQ,NORTHARC,,,,2024-09-16,2024-09-19,2024-09-24,Northern Arc Capital Limited,
+,25-SEP-2024,23-SEP-2024,   120,30-SEP-2024,Rs.114 to Rs.120,BE,MANBA,Manba Finance Limited,manba,27-SEP-2024,2024-09-23,2024-09-25,2024-09-30,Manba Finance Limited,False
+,27-SEP-2024,25-SEP-2024,   220,03-OCT-2024,Rs.209 to Rs.220,EQ,KRN,KRN Heat Exchanger and Refrigeration Limited,krn,30-SEP-2024,2024-09-25,2024-09-27,2024-10-03,KRN Heat Exchanger and Refrigeration Limited,False
+,30-SEP-2024,26-SEP-2024,   168,04-OCT-2024,Rs.159 to Rs.168,BE,DIFFNKG,Diffusion Engineers Limited,diffnkg,02-OCT-2024,2024-09-26,2024-09-30,2024-10-04,Diffusion Engineers Limited,False
+,10-OCT-2024,08-OCT-2024,    95,15-OCT-2024,Rs.90 to Rs.95,EQ,GARUDA,Garuda Construction and Engineering Limited,garuda,11-OCT-2024,2024-10-08,2024-10-10,2024-10-15,Garuda Construction and Engineering Limited,False
+,17-OCT-2024,15-OCT-2024,  1960,22-OCT-2024,Rs.1865 to Rs.1960,EQ,HYUNDAI,Hyundai Motor India Limited,hyundai,18-OCT-2024,2024-10-15,2024-10-17,2024-10-22,Hyundai Motor India Limited,False
+,23-OCT-2024,21-OCT-2024,   203,28-OCT-2024,Rs.192 to Rs.203,EQ,DBEIL,Deepak Builders & Engineers India Limited,dbeil,24-OCT-2024,2024-10-21,2024-10-23,2024-10-28,Deepak Builders & Engineers India Limited,False
+,23-OCT-2024,21-OCT-2024,  1503,28-OCT-2024,Rs.1427 to Rs.1503,EQ,WAAREEENER,Waaree Energies Limited,waareeener,24-OCT-2024,2024-10-21,2024-10-23,2024-10-28,Waaree Energies Limited,False
+,25-OCT-2024,23-OCT-2024,   352,30-OCT-2024,Rs.334 to Rs.352,EQ,GODAVARIB,Godavari Biorefineries Limited,godavarib,27-OCT-2024,2024-10-23,2024-10-25,2024-10-30,Godavari Biorefineries Limited,False
+,,,463.0,,₹440 to ₹463,EQ,AFCONS,,,,2024-10-25,2024-10-29,2024-11-04,Afcons Infrastructure Limited,
+,07-NOV-2024,05-NOV-2024,    30,12-NOV-2024,Rs.28 to Rs.30,EQ,SAGILITY,Sagility India Limited,sagility,09-NOV-2024,2024-11-05,2024-11-07,2024-11-12,Sagility India Limited,False
+,08-NOV-2024,06-NOV-2024,   289,13-NOV-2024,Rs.275 to Rs.289,EQ,ACMESOLAR,ACME Solar Holdings Limited,acmesolar,09-NOV-2024,2024-11-06,2024-11-08,2024-11-13,ACME Solar Holdings Limited,False
+,08-NOV-2024,06-NOV-2024,   390,13-NOV-2024,Rs.371 to Rs.390,EQ,SWIGGY,Swiggy Limited,swiggy,09-NOV-2024,2024-11-06,2024-11-08,2024-11-13,Swiggy Limited,False
+,11-NOV-2024,07-NOV-2024,    74,14-NOV-2024,Rs.70 to Rs.74,EQ,NIVABUPA,Niva Bupa Health Insurance Company Limited,nivabupa,12-NOV-2024,2024-11-07,2024-11-11,2024-11-14,Niva Bupa Health Insurance Company Limited,False
+,18-NOV-2024,13-NOV-2024,   273,22-NOV-2024,Rs.259 to Rs.273,EQ,BLACKBUCK,Zinka Logistics Solutions Limited,blackbuck,20-NOV-2024,2024-11-13,2024-11-18,2024-11-22,Zinka Logistics Solutions Limited,False
+,,,108.0,,₹102 to ₹108,EQ,NTPCGREEN,,,,2024-11-19,2024-11-22,2024-11-27,NTPC Green Energy Limited,
+,26-NOV-2024,22-NOV-2024,   148,29-NOV-2024,Rs.140 to Rs.148,EQ,EIEL,Enviro Infra Engineers Limited,eiel,28-NOV-2024,2024-11-22,2024-11-26,2024-11-29,Enviro Infra Engineers Limited,False
+,03-DEC-2024,29-NOV-2024,   441,06-DEC-2024,Rs.420 to Rs.441,EQ,SURAKSHA,Suraksha Diagnostic Limited,suraksha,05-DEC-2024,2024-11-29,2024-12-03,2024-12-06,Suraksha Diagnostic Limited,False
+,13-DEC-2024,11-DEC-2024,    78,18-DEC-2024,Rs.74 to Rs.78,EQ,VMM,Vishal Mega Mart Limited,vmm,15-DEC-2024,2024-12-11,2024-12-13,2024-12-18,Vishal Mega Mart Limited,False
+,13-DEC-2024,11-DEC-2024,   279,18-DEC-2024,Rs.265 to Rs.279,EQ,MOBIKWIK,One MobiKwik Systems Limited,mobikwik,15-DEC-2024,2024-12-11,2024-12-13,2024-12-18,One MobiKwik Systems Limited,False
+,13-DEC-2024,11-DEC-2024,   549,18-DEC-2024,Rs.522 to Rs.549,EQ,SAILIFE,Sai Life Sciences Limited,sailife,15-DEC-2024,2024-12-11,2024-12-13,2024-12-18,Sai Life Sciences Limited,False
+,16-DEC-2024,12-DEC-2024,  1329,19-DEC-2024,Rs.1265 to Rs.1329,EQ,IKS,Inventurus Knowledge Solutions Limited,iks,18-DEC-2024,2024-12-12,2024-12-16,2024-12-19,Inventurus Knowledge Solutions Limited,False
+,17-DEC-2024,13-DEC-2024,   417,20-DEC-2024,Rs.397 to Rs.417,EQ,IGIL,International Gemmological Institute (India) Limited,igil,19-DEC-2024,2024-12-13,2024-12-17,2024-12-20,International Gemmological Institute (India) Limited,False
+,23-DEC-2024,19-DEC-2024,   432,27-DEC-2024,Rs.410 to Rs.432,EQ,TRANSRAILL,Transrail Lighting Limited,transraill,28-DEC-2024,2024-12-19,2024-12-23,2024-12-27,Transrail Lighting Limited,False
+,23-DEC-2024,19-DEC-2024,   283,27-DEC-2024,Rs.269 to Rs.283,EQ,DAMCAPITAL,DAM Capital Advisors Limited,damcapital,24-DEC-2024,2024-12-19,2024-12-23,2024-12-27,DAM Capital Advisors Limited,False
+,23-DEC-2024,19-DEC-2024,   321,27-DEC-2024,Rs.305 to Rs.321,EQ,SANATHAN,Sanathan Textiles Limited,sanathan,24-DEC-2024,2024-12-19,2024-12-23,2024-12-27,Sanathan Textiles Limited,False
+,23-DEC-2024,19-DEC-2024,   243,27-DEC-2024,Rs.230 to Rs.243,BE,MAMATA,Mamata Machinery Limited,mamata,24-DEC-2024,2024-12-19,2024-12-23,2024-12-27,Mamata Machinery Limited,False
+,23-DEC-2024,19-DEC-2024,   701,27-DEC-2024,Rs.665 to Rs.701,EQ,CEWATER,Concord Enviro Systems Limited,cewater,24-DEC-2024,2024-12-19,2024-12-23,2024-12-27,Concord Enviro Systems Limited,False
+,24-DEC-2024,20-DEC-2024,   704,30-DEC-2024,Rs.668 to Rs.704 ,EQ,CARRARO,Carraro India Limited,carraro,26-DEC-2024,2024-12-20,2024-12-24,2024-12-30,Carraro India Limited,False
+,24-DEC-2024,20-DEC-2024,   643,30-DEC-2024,Rs.610 to Rs.643,EQ,VENTIVE,Ventive Hospitality Limited,ventive,26-DEC-2024,2024-12-20,2024-12-24,2024-12-30,Ventive Hospitality Limited,False
+,24-DEC-2024,20-DEC-2024,   391,30-DEC-2024,Rs.372 to Rs.391,EQ,SENORES,Senores Pharmaceuticals Limited,senores,26-DEC-2024,2024-12-20,2024-12-24,2024-12-30,Senores Pharmaceuticals Limited,False
+,26-DEC-2024,23-DEC-2024,   785,31-DEC-2024,Rs.745 to Rs.785 ,EQ,UNIMECH,Unimech Aerospace and Manufacturing Limited,unimech,28-DEC-2024,2024-12-23,2024-12-26,2024-12-31,Unimech Aerospace and Manufacturing Limited,False
+,02-JAN-2025,31-DEC-2024,   215,07-JAN-2025,Rs.204 to Rs.215 ,EQ,INDOFARM,Indo Farm Equipment Limited,indofarm,04-JAN-2025,2024-12-31,2025-01-02,2025-01-07,Indo Farm Equipment Limited,False
+,08-JAN-2025,06-JAN-2025,   140,13-JAN-2025,Rs.133 to Rs.140 ,EQ,SGLTL,Standard Glass Lining Technology Limited,sgltl,10-JAN-2025,2025-01-06,2025-01-08,2025-01-13,Standard Glass Lining Technology Limited,False
+,09-JAN-2025,07-JAN-2025,   290,14-JAN-2025,Rs.275 to Rs.290,EQ,QUADFUTURE,Quadrant Future Tek Limited,quadfuture,13-JAN-2025,2025-01-07,2025-01-09,2025-01-14,Quadrant Future Tek Limited,False
+,15-JAN-2025,13-JAN-2025,   428,20-JAN-2025,Rs.407 to Rs.428,EQ,LAXMIDENTL,Laxmi Dental Limited,laxmidentl,17-JAN-2025,2025-01-13,2025-01-15,2025-01-20,Laxmi Dental Limited,False
+,20-JAN-2025,16-JAN-2025,    90,23-JAN-2025,Rs.85 to Rs.90,BE,STALLION,Stallion India Fluorochemicals Limited,stallion,21-JAN-2025,2025-01-16,2025-01-20,2025-01-23,Stallion India Fluorochemicals Limited,False
+,24-JAN-2025,22-JAN-2025,   294,29-JAN-2025,Rs.279 to Rs.294,BE,DENTA,Denta Water and Infra Solutions Limited,denta,25-JAN-2025,2025-01-22,2025-01-24,2025-01-29,Denta Water and Infra Solutions Limited,False
+,31-JAN-2025,29-JAN-2025,   402,04-FEB-2025,Rs.382 to Rs.402,EQ,AGARWALEYE,Dr. Agarwal's Health Care Limited,agarwaleye,01-FEB-2025,2025-01-29,2025-01-31,2025-02-04,Dr. Agarwal's Health Care Limited,False
+,08-NOV-2023,06-NOV-2023,  1381,06-FEB-2025,Rs.752 to Rs.792,EQ,PROTEAN,Protean eGov Technologies Limited,protean,10-NOV-2023,2023-11-06,2023-11-08,2025-02-06,Protean eGov Technologies Limited,False
+,12-FEB-2025,10-FEB-2025,   629,17-FEB-2025,Rs.599 to Rs.629,EQ,AJAXENGG,Ajax Engineering Limited,ajaxengg,13-FEB-2025,2025-02-10,2025-02-12,2025-02-17,Ajax Engineering Limited,False
+,14-FEB-2025,12-FEB-2025,   708,19-FEB-2025,Rs.674 to Rs.708,EQ,HEXT,Hexaware Technologies Limited,hext,16-FEB-2025,2025-02-12,2025-02-14,2025-02-19,Hexaware Technologies Limited,False
+,18-FEB-2025,14-FEB-2025,   425,24-FEB-2025,Rs.401 to Rs.425,EQ,QPOWER,Quality Power Electrical Equipments Limited,qpower,19-FEB-2025,2025-02-14,2025-02-18,2025-02-24,Quality Power Electrical Equipments Limited,False
+,30-APR-2025,28-APR-2025,   321,06-MAY-2025,Rs.304 to Rs.321,EQ,ATHERENERG,Ather Energy Limited,atherenerg,01-MAY-2025,2025-04-28,2025-04-30,2025-05-06,Ather Energy Limited,False
+,22-MAY-2025,20-MAY-2025,   216,27-MAY-2025,Rs.205 to Rs.216,BE,BORANA,Borana Weaves Limited,borana,23-MAY-2025,2025-05-20,2025-05-22,2025-05-27,Borana Weaves Limited,False
+,23-MAY-2025,21-MAY-2025,    90,28-MAY-2025,Rs.85 to Rs.90,EQ,BELRISE,Belrise Industries Limited,belrise,24-MAY-2025,2025-05-21,2025-05-23,2025-05-28,Belrise Industries Limited,False
+,28-MAY-2025,26-MAY-2025,   435,02-JUN-2025,Rs.413 to Rs.435,EQ,THELEELA,Schloss Bangalore Limited,theleela,29-MAY-2025,2025-05-26,2025-05-28,2025-06-02,Schloss Bangalore Limited,False
+,,,235.0,,₹223 to ₹235,EQ,AEGISVOPAK,,,,2025-05-26,2025-05-28,2025-06-02,Aegis Vopak Terminals Limited,
+,29-MAY-2025,27-MAY-2025,   105,03-JUN-2025,Rs.95 to Rs.105,BE,PROSTARM,Prostarm Info Systems Limited,prostarm,30-MAY-2025,2025-05-27,2025-05-29,2025-06-03,Prostarm Info Systems Limited,False
+,30-MAY-2025,28-MAY-2025,   140,04-JUN-2025,Rs.130 Rs.140,BE,SCODATUBES,Scoda Tubes Limited,scodatubes,01-JUN-2025,2025-05-28,2025-05-30,2025-06-04,Scoda Tubes Limited,False
+,17-JUN-2025,13-JUN-2025,   614,20-JUN-2025,Rs.584 to Rs.614,EQ,OSWALPUMPS,Oswal Pumps Limited,oswalpumps,18-JUN-2025,2025-06-13,2025-06-17,2025-06-20,Oswal Pumps Limited,False
+,20-JUN-2025,18-JUN-2025,   222,25-JUN-2025,Rs.210 to Rs.222,EQ,ARISINFRA,Arisinfra Solutions Limited,arisinfra,21-JUN-2025,2025-06-18,2025-06-20,2025-06-25,Arisinfra Solutions Limited,False
+,26-JUN-2025,24-JUN-2025,   414,01-JUL-2025,Rs.387 to Rs.414,EQ,KALPATARU,Kalpataru Limited,kalpataru,27-JUN-2025,2025-06-24,2025-06-26,2025-07-01,Kalpataru Limited,False
+,26-JUN-2025,24-JUN-2025,    71,01-JUL-2025,Rs.67 to Rs.71,BE,GLOBECIVIL,Globe Civil Projects Limited,globecivil,28-JUN-2025,2025-06-24,2025-06-26,2025-07-01,Globe Civil Projects Limited,False
+,26-JUN-2025,24-JUN-2025,   400,01-JUL-2025,Rs.380 to Rs.400,EQ,ELLEN,Ellenbarrie Industrial Gases Limited,ellen,28-JUN-2025,2025-06-24,2025-06-26,2025-07-01,Ellenbarrie Industrial Gases Limited,False
+,27-JUN-2025,25-JUN-2025,    82,02-JUL-2025,Rs.77 to Rs.82,EQ,SAMBHV,Sambhv Steel Tubes Limited,sambhv,29-JUN-2025,2025-06-25,2025-06-27,2025-07-02,Sambhv Steel Tubes Limited,False
+,27-JUN-2025,25-JUN-2025,   740,02-JUL-2025,Rs.700 to Rs.740,EQ,HDBFS,HDB Financial Services Limited,hdbfs,29-JUN-2025,2025-06-25,2025-06-27,2025-07-02,HDB Financial Services Limited,False
+,30-JUN-2025,26-JUN-2025,   111,03-JUL-2025,Rs.105 to Rs.111,BE,IGCL,Indogulf Cropsciences Limited,igcl,01-JUL-2025,2025-06-26,2025-06-30,2025-07-03,Indogulf Cropsciences Limited,False
+,04-JUL-2025,02-JUL-2025,   245,09-JUL-2025,Rs.233 to Rs.245,EQ,CRIZAC,CRIZAC LIMITED,crizac,05-JUL-2025,2025-07-02,2025-07-04,2025-07-09,CRIZAC LIMITED,False
+,09-JUL-2025,07-JUL-2025,  1100,14-JUL-2025,Rs.1045 to Rs.1100,EQ,TRAVELFOOD,Travel Food Services Limited,travelfood,10-JUL-2025,2025-07-07,2025-07-09,2025-07-14,Travel Food Services Limited,False
+,14-JUL-2025,10-JUL-2025,   407,17-JUL-2025,Rs.387 to Rs.407,EQ,SMARTWORKS,Smartworks Coworking Spaces Limited,smartworks,15-JUL-2025,2025-07-10,2025-07-14,2025-07-17,Smartworks Coworking Spaces Limited,False
+,16-JUL-2025,14-JUL-2025,   570,21-JUL-2025,Rs.540 to Rs.570,EQ,ANTHEM,Anthem Biosciences Limited,anthem,17-JUL-2025,2025-07-14,2025-07-16,2025-07-21,Anthem Biosciences Limited,False
+,25-JUL-2025,23-JUL-2025,   237,30-JUL-2025,Rs.225 to Rs.237,EQ,INDIQUBE,Indiqube Spaces Limited,indiqube,26-JUL-2025,2025-07-23,2025-07-25,2025-07-30,Indiqube Spaces Limited,False
+,25-JUL-2025,23-JUL-2025,   237,30-JUL-2025,Rs.225 to Rs.237,EQ,EBGNG,GNG Electronics Limited,ebgng,26-JUL-2025,2025-07-23,2025-07-25,2025-07-30,GNG Electronics Limited,False
+,28-JUL-2025,24-JUL-2025,    90,31-JUL-2025,Rs.85 to Rs.90,EQ,BRIGHOTEL,Brigade Hotel Ventures Limited,brighotel,29-JUL-2025,2025-07-24,2025-07-28,2025-07-31,Brigade Hotel Ventures Limited,False
+,29-JUL-2025,25-JUL-2025,   199,01-AUG-2025,Rs.189 to Rs.199,EQ,SHANTIGOLD,Shanti Gold International Limited,shantigold,30-JUL-2025,2025-07-25,2025-07-29,2025-08-01,Shanti Gold International Limited,False
+,31-JUL-2025,29-JUL-2025,   158,05-AUG-2025,Rs.150 to Rs.158,EQ,LAXMIINDIA,Laxmi India Finance Limited,laxmiindia,01-AUG-2025,2025-07-29,2025-07-31,2025-08-05,Laxmi India Finance Limited,False
+,31-JUL-2025,29-JUL-2025,   675,05-AUG-2025,Rs.640 to Rs.675,EQ,CPPLUS,Aditya Infotech Limited,cpplus,01-AUG-2025,2025-07-29,2025-07-31,2025-08-05,Aditya Infotech Limited,False
+,01-AUG-2025,30-JUL-2025,   150,06-AUG-2025,Rs.140 to Rs.150,EQ,LOTUSDEV,Sri Lotus Developers and Realty Limited,lotusdev,02-AUG-2025,2025-07-30,2025-08-01,2025-08-06,Sri Lotus Developers and Realty Limited,False
+,01-AUG-2025,30-JUL-2025,   385,06-AUG-2025,Rs.366 to Rs.385,EQ,MBEL,M&B Engineering Limited,mbel,02-AUG-2025,2025-07-30,2025-08-01,2025-08-06,M&B Engineering Limited,False
+,07-AUG-2025,05-AUG-2025,    70,12-AUG-2025,Rs.65 to Rs.70,BE,HILINFRA,Highway Infrastructure Limited,hilinfra,08-AUG-2025,2025-08-05,2025-08-07,2025-08-12,Highway Infrastructure Limited,False
+,11-AUG-2025,07-AUG-2025,   275,14-AUG-2025,Rs.260 to Rs.275,EQ,ALLTIME,All Time Plastics Limited,alltime,12-AUG-2025,2025-08-07,2025-08-11,2025-08-14,All Time Plastics Limited,False
+,11-AUG-2025,07-AUG-2025,   147,14-AUG-2025,Rs.139 to Rs.147,EQ,JSWCEMENT,JSW Cement Limited,jswcement,12-AUG-2025,2025-08-07,2025-08-11,2025-08-14,JSW Cement Limited,False
+,13-AUG-2025,11-AUG-2025,   517,19-AUG-2025,Rs.492 to Rs.517,EQ,BLUESTONE,BlueStone Jewellery and Lifestyle Limited,bluestone,14-AUG-2025,2025-08-11,2025-08-13,2025-08-19,BlueStone Jewellery and Lifestyle Limited,False
+,14-AUG-2025,12-AUG-2025,   102,20-AUG-2025,Rs.96 to Rs.102,EQ,REGAAL,Regaal Resources Limited,regaal,15-AUG-2025,2025-08-12,2025-08-14,2025-08-20,Regaal Resources Limited,False
+,21-AUG-2025,19-AUG-2025,   252,26-AUG-2025,Rs.240 to Rs.252,EQ,SHREEJISPG,Shreeji Shipping Global Limited,shreejispg,22-AUG-2025,2025-08-19,2025-08-21,2025-08-26,Shreeji Shipping Global Limited,False
+,21-AUG-2025,19-AUG-2025,   332,26-AUG-2025,Rs.315 to Rs.332,EQ,VIKRAMSOLR,Vikram Solar Limited,vikramsolr,22-AUG-2025,2025-08-19,2025-08-21,2025-08-26,Vikram Solar Limited,False
+,21-AUG-2025,19-AUG-2025,   255,26-AUG-2025,Rs.237 to Rs.255,BE,PATELRMART,Patel Retail Limited,patelrmart,22-AUG-2025,2025-08-19,2025-08-21,2025-08-26,Patel Retail Limited,False
+,21-AUG-2025,19-AUG-2025,   325,26-AUG-2025,Rs.309 to Rs.325,EQ,GEMAROMA,Gem Aromatics Limited,gemaroma,22-AUG-2025,2025-08-19,2025-08-21,2025-08-26,Gem Aromatics Limited,False
+,22-AUG-2025,20-AUG-2025,   561,28-AUG-2025,Rs.533 to Rs.561,EQ,MEIL,Mangal Electrical Industries Limited,meil,23-AUG-2025,2025-08-20,2025-08-22,2025-08-28,Mangal Electrical Industries Limited,False
+,29-AUG-2025,26-AUG-2025,    97,03-SEP-2025,Rs.92 to Rs.97,EQ,VIKRAN,Vikran Engineering Limited,vikran,30-AUG-2025,2025-08-26,2025-08-29,2025-09-03,Vikran Engineering Limited,False
+,29-AUG-2025,26-AUG-2025,    91,03-SEP-2025,Rs.86 to Rs.91,BE,AHCL,Anlon Healthcare Limited,ahcl,30-AUG-2025,2025-08-26,2025-08-29,2025-09-03,Anlon Healthcare Limited,False
+,03-SEP-2025,01-SEP-2025,   126,09-SEP-2025,Rs.120 to Rs.126,BE,AMANTA,Amanta Healthcare Limited,amanta,05-SEP-2025,2025-09-01,2025-09-03,2025-09-09,Amanta Healthcare Limited,False
+,12-SEP-2025,10-SEP-2025,    61,17-SEP-2025,Rs.56 to Rs.61,BE,DEVX,Dev Accelerator Limited,devx,13-SEP-2025,2025-09-10,2025-09-12,2025-09-17,Dev Accelerator Limited,False
+,12-SEP-2025,10-SEP-2025,   165,17-SEP-2025,Rs.155 to Rs.165,EQ,SHRINGARMS,Shringar House of Mangalsutra Limited,shringarms,13-SEP-2025,2025-09-10,2025-09-12,2025-09-17,Shringar House of Mangalsutra Limited,False
+,12-SEP-2025,10-SEP-2025,   103,17-SEP-2025,Rs.98 to Rs.103,EQ,URBANCO,Urban Company Limited,urbanco,13-SEP-2025,2025-09-10,2025-09-12,2025-09-17,Urban Company Limited,False
+,18-SEP-2025,16-SEP-2025,   247,23-SEP-2025,Rs.235 to Rs.247,EQ,EUROPRATIK,Euro Pratik Sales Limited,europratik,19-SEP-2025,2025-09-16,2025-09-18,2025-09-23,Euro Pratik Sales Limited,False
+,19-SEP-2025,17-SEP-2025,    99,24-SEP-2025,Rs.94 to Rs.99,BE,VMSTMT,VMS TMT Limited,vmstmt,20-SEP-2025,2025-09-17,2025-09-19,2025-09-24,VMS TMT Limited,False
+,22-SEP-2025,18-SEP-2025,   299,25-SEP-2025,Rs.284 to Rs.299,EQ,IVALUE,Ivalue Infosolutions Limited,ivalue,23-SEP-2025,2025-09-18,2025-09-22,2025-09-25,Ivalue Infosolutions Limited,False
+,23-SEP-2025,19-SEP-2025,   465,26-SEP-2025,Rs.442 to Rs.465,EQ,SAATVIK,Saatvik Green Energy Limited,saatvik,24-SEP-2025,2025-09-19,2025-09-23,2025-09-26,Saatvik Green Energy Limited,False
+,23-SEP-2025,19-SEP-2025,   153,26-SEP-2025,Rs.145 to Rs.153,EQ,GKENERGY,GK Energy Limited,gkenergy,24-SEP-2025,2025-09-19,2025-09-23,2025-09-26,GK Energy Limited,False
+,24-SEP-2025,22-SEP-2025,   754,29-SEP-2025,Rs.718 to Rs.754,EQ,ATLANTAELE,Atlanta Electricals Limited,atlantaele,25-SEP-2025,2025-09-22,2025-09-24,2025-09-29,Atlanta Electricals Limited,False
+,24-SEP-2025,22-SEP-2025,   322,29-SEP-2025,Rs.306 to Rs.322,EQ,GANESHCP,Ganesh Consumer Products Limited,ganeshcp,25-SEP-2025,2025-09-22,2025-09-24,2025-09-29,Ganesh Consumer Products Limited,False
+,25-SEP-2025,23-SEP-2025,   423,30-SEP-2025,Rs.402 to Rs.423,EQ,STYL,Seshaasai Technologies Limited,styl,26-SEP-2025,2025-09-23,2025-09-25,2025-09-30,Seshaasai Technologies Limited,False
+,25-SEP-2025,23-SEP-2025,   351,30-SEP-2025,Rs.333 to Rs.351,EQ,SOLARWORLD,Solarworld Energy Solutions Limited,solarworld,26-SEP-2025,2025-09-23,2025-09-25,2025-09-30,Solarworld Energy Solutions Limited,False
+,25-SEP-2025,23-SEP-2025,   890,30-SEP-2025,Rs.846 to Rs.890,EQ,JARO,Jaro Institute of Technology Management and Research Limited,jaro,26-SEP-2025,2025-09-23,2025-09-25,2025-09-30,Jaro Institute of Technology Management and Research Limited,False
+,25-SEP-2025,23-SEP-2025,   414,30-SEP-2025,Rs.393 to Rs.414,EQ,ARSSBL,Anand Rathi Share and Stock Brokers Limited,arssbl,26-SEP-2025,2025-09-23,2025-09-25,2025-09-30,Anand Rathi Share and Stock Brokers Limited,False
+,26-SEP-2025,24-SEP-2025,   232,01-OCT-2025,Rs.220 to Rs.232,EQ,JAINREC,Jain Resource Recycling Limited,jainrec,27-SEP-2025,2025-09-24,2025-09-26,2025-10-01,Jain Resource Recycling Limited,False
+,26-SEP-2025,24-SEP-2025,   204,01-OCT-2025,Rs.194 to Rs.204,EQ,EPACKPEB,Epack Prefab Technologies Limited,epackpeb,27-SEP-2025,2025-09-24,2025-09-26,2025-10-01,Epack Prefab Technologies Limited,False
+,26-SEP-2025,24-SEP-2025,    99,01-OCT-2025,Rs.94 to Rs.99,BE,BMWVENTLTD,BMW Ventures Limited,bmwventltd,27-SEP-2025,2025-09-24,2025-09-26,2025-10-01,BMW Ventures Limited,False
+,29-SEP-2025,25-SEP-2025,   496,03-OCT-2025,Rs.472 to Rs.496,EQ,TRUALT,TruAlt Bioenergy Limited,trualt,30-SEP-2025,2025-09-25,2025-09-29,2025-10-03,TruAlt Bioenergy Limited,False
+,29-SEP-2025,25-SEP-2025,   121,03-OCT-2025,Rs.115 to Rs.121,BE,JKIPL,Jinkushal Industries Limited,jkipl,30-SEP-2025,2025-09-25,2025-09-29,2025-10-03,Jinkushal Industries Limited,False
+,30-SEP-2025,26-SEP-2025,   219,06-OCT-2025,Rs.208 to Rs.219,EQ,PACEDIGITK,Pace Digitek Limited,pacedigitk,01-OCT-2025,2025-09-26,2025-09-30,2025-10-06,Pace Digitek Limited,False
+,01-OCT-2025,29-SEP-2025,   191,07-OCT-2025,Rs.181 to Rs.191,BE,FABTECH,Fabtech Technologies Limited,fabtech,02-OCT-2025,2025-09-29,2025-10-01,2025-10-07,Fabtech Technologies Limited,False
+,01-OCT-2025,29-SEP-2025,   129,07-OCT-2025,Rs.120 to Rs.129,EQ,GLOTTIS,Glottis Limited,glottis,02-OCT-2025,2025-09-29,2025-10-01,2025-10-07,Glottis Limited,False
+,03-OCT-2025,29-SEP-2025,   135,08-OCT-2025,Rs.128 to Rs.135,BE,OMFREIGHT,Om Freight Forwarders Limited,omfreight,04-OCT-2025,2025-09-29,2025-10-03,2025-10-08,Om Freight Forwarders Limited,False
+,03-OCT-2025,30-SEP-2025,   100,08-OCT-2025,Rs.95 to Rs.100,BE,ADVANCE,Advance Agrolife Limited,advance,04-OCT-2025,2025-09-30,2025-10-03,2025-10-08,Advance Agrolife Limited,False
+,07-OCT-2025,03-OCT-2025,   648,10-OCT-2025,Rs.615 to Rs.648,EQ,WEWORK,WeWork India Management Limited,wework,08-OCT-2025,2025-10-03,2025-10-07,2025-10-10,WeWork India Management Limited,False
+,,,326.0,,₹310 to ₹326,EQ,TATACAP,,,,2025-10-06,2025-10-08,2025-10-13,Tata Capital Limited,
+,09-OCT-2025,07-OCT-2025,  1140,14-OCT-2025,Rs.1080 to Rs.1140,EQ,LGEINDIA,LG Electronics India Limited,lgeindia,10-OCT-2025,2025-10-07,2025-10-09,2025-10-14,LG Electronics India Limited,False
+,13-OCT-2025,09-OCT-2025,   485,16-OCT-2025,Rs.461 to Rs.485,EQ,RUBICON,Rubicon Research Limited,rubicon,14-OCT-2025,2025-10-09,2025-10-13,2025-10-16,Rubicon Research Limited,False
+,13-OCT-2025,09-OCT-2025,   266,16-OCT-2025,Rs.253 to Rs.266,EQ,CRAMC,Canara Robeco Asset Management Company Limited,cramc,14-OCT-2025,2025-10-09,2025-10-13,2025-10-16,Canara Robeco Asset Management Company Limited,False
+,,,106.0,,₹100 to ₹106,EQ,CANHLIFE,,,,2025-10-10,2025-10-14,2025-10-17,Canara HSBC Life Insurance Company Limited,
+,17-OCT-2025,15-OCT-2025,  1065,24-OCT-2025,Rs.1014 to Rs.1065,EQ,MIDWESTLTD,Midwest Limited,midwestltd,18-OCT-2025,2025-10-15,2025-10-17,2025-10-24,Midwest Limited,False
+,31-OCT-2025,29-OCT-2025,   730,06-NOV-2025,Rs.695 to Rs.730,EQ,ORKLAINDIA,Orkla India Limited,orklaindia,01-NOV-2025,2025-10-29,2025-10-31,2025-11-06,Orkla India Limited,False
+,03-NOV-2025,30-OCT-2025,   585,07-NOV-2025,Rs.557 to Rs.585,EQ,STUDDS,Studds Accessories Limited,studds,04-NOV-2025,2025-10-30,2025-11-03,2025-11-07,Studds Accessories Limited,False
+,04-NOV-2025,31-OCT-2025,   402,10-NOV-2025,Rs.382 to Rs.402,EQ,LENSKART,Lenskart Solutions Limited,lenskart,05-NOV-2025,2025-10-31,2025-11-04,2025-11-10,Lenskart Solutions Limited,False
+,07-NOV-2025,04-NOV-2025,   100,12-NOV-2025,Rs.95 to Rs.100,EQ,GROWW,Billionbrains Garage Ventures Limited,groww,08-NOV-2025,2025-11-04,2025-11-07,2025-11-12,Billionbrains Garage Ventures Limited,False
+,11-NOV-2025,07-NOV-2025,   221,14-NOV-2025,Rs.210 to Rs.221,EQ,PINELABS,Pine Labs Limited,pinelabs,12-NOV-2025,2025-11-07,2025-11-11,2025-11-14,Pine Labs Limited,False
+,13-NOV-2025,11-NOV-2025,   109,18-NOV-2025,Rs.103 to Rs.109,EQ,PWL,Physicswallah Limited,physics,14-NOV-2025,2025-11-11,2025-11-13,2025-11-18,Physicswallah Limited,False
+,13-NOV-2025,11-NOV-2025,   217,18-NOV-2025,Rs.206 to Rs.217,EQ,EMMVEE,Emmvee Photovoltaic Power Limited,emmvee,14-NOV-2025,2025-11-11,2025-11-13,2025-11-18,Emmvee Photovoltaic Power Limited,False
+,14-NOV-2025,12-NOV-2025,   397,19-NOV-2025,Rs.378 to Rs.397,EQ,TENNIND,Tenneco Clean Air India Limited,tennind,15-NOV-2025,2025-11-12,2025-11-14,2025-11-19,Tenneco Clean Air India Limited,False
+,17-NOV-2025,13-NOV-2025,   228,20-NOV-2025,Rs.216 to Rs.228,EQ,UTLSOLAR,Fujiyama Power Systems Limited,utlsolar,18-NOV-2025,2025-11-13,2025-11-17,2025-11-20,Fujiyama Power Systems Limited,False
+,18-NOV-2025,14-NOV-2025,   577,21-NOV-2025,Rs.549 to Rs.577,EQ,CAPILLARY,Capillary Technologies India Limited,capillary,19-NOV-2025,2025-11-14,2025-11-18,2025-11-21,Capillary Technologies India Limited,False
+,21-NOV-2025,19-NOV-2025,   120,26-NOV-2025,Rs.114 to Rs.120,EQ,EXCELSOFT,Excelsoft Technologies Limited,excelsoft,22-NOV-2025,2025-11-19,2025-11-21,2025-11-26,Excelsoft Technologies Limited,False
+,25-NOV-2025,21-NOV-2025,   593,28-NOV-2025,Rs.563 to Rs.593,EQ,SUDEEPPHRM,Sudeep Pharma Limited,sudeepphrm,26-NOV-2025,2025-11-21,2025-11-25,2025-11-28,Sudeep Pharma Limited,False
+,05-DEC-2025,03-DEC-2025,   124,10-DEC-2025,Rs.118 to Rs.124,EQ,AEQUS,Aequs Limited,aequs,06-DEC-2025,2025-12-03,2025-12-05,2025-12-10,Aequs Limited,False
+,05-DEC-2025,03-DEC-2025,   111,10-DEC-2025,Rs.105 to Rs.111,EQ,MEESHO,Meesho Limited,meesho,06-DEC-2025,2025-12-03,2025-12-05,2025-12-10,Meesho Limited,False
+,05-DEC-2025,03-DEC-2025,    52,10-DEC-2025,Rs.48 to Rs.52,EQ,VIDYAWIRES,Vidya Wires Limited,vidyawires,06-DEC-2025,2025-12-03,2025-12-05,2025-12-10,Vidya Wires Limited,False
+,10-DEC-2025,08-DEC-2025,  1062,15-DEC-2025,Rs.1008 to Rs.1062,EQ,CORONA,Corona Remedies Limited,corona,11-DEC-2025,2025-12-08,2025-12-10,2025-12-15,Corona Remedies Limited,False
+,10-DEC-2025,08-DEC-2025,   195,15-DEC-2025,Rs.185 to Rs.195,EQ,WAKEFIT,Wakefit Innovations Limited,wakefit,11-DEC-2025,2025-12-08,2025-12-10,2025-12-15,Wakefit Innovations Limited,False
+,12-DEC-2025,10-DEC-2025,   162,17-DEC-2025,Rs.154 to Rs.162,EQ,PARKHOSPS,Park Medi World Limited,parkhosps,13-DEC-2025,2025-12-10,2025-12-12,2025-12-17,Park Medi World Limited,False
+,12-DEC-2025,10-DEC-2025,   460,17-DEC-2025,Rs.438 to Rs.460,EQ,NEPHROPLUS,Nephrocare Health Services Limited,nephroplus,13-DEC-2025,2025-12-10,2025-12-12,2025-12-17,Nephrocare Health Services Limited,False
+,16-DEC-2025,12-DEC-2025,  2165,19-DEC-2025,Rs.2061 to Rs.2165,EQ,ICICIAMC,ICICI Prudential Asset Management Company Limited,iciciamc,17-DEC-2025,2025-12-12,2025-12-16,2025-12-19,ICICI Prudential Asset Management Company Limited,False
+,18-DEC-2025,16-DEC-2025,   384,23-DEC-2025,Rs.365 to Rs.384,EQ,KSHINTL,KSH International Limited,kshintl,19-DEC-2025,2025-12-16,2025-12-18,2025-12-23,KSH International Limited,False
+,24-DEC-2025,22-DEC-2025,   114,30-DEC-2025,Rs.108 to Rs.114,EQ,GKSL,Gujarat Kidney and Super Speciality Limited,gksl,25-DEC-2025,2025-12-22,2025-12-24,2025-12-30,Gujarat Kidney and Super Speciality Limited,False
+,13-JAN-2026,09-JAN-2026,    23,19-JAN-2026,Rs.21 to Rs.23,EQ,BHARATCOAL,Bharat Coking Coal Limited,bharatcoal,14-JAN-2026,2026-01-09,2026-01-13,2026-01-19,Bharat Coking Coal Limited,False
+,16-JAN-2026,13-JAN-2026,   361,21-JAN-2026,Rs.343 to Rs.361,EQ,AMAGI,Amagi Media Labs Limited,amagi,17-JAN-2026,2026-01-13,2026-01-16,2026-01-21,Amagi Media Labs Limited,False
+,22-JAN-2026,20-JAN-2026,   124,28-JAN-2026,Rs.118 to Rs.124,EQ,SHADOWFAX,Shadowfax Technologies Limited,shadowfax,23-JAN-2026,2026-01-20,2026-01-22,2026-01-28,Shadowfax Technologies Limited,False
+,11-FEB-2026,09-FEB-2026,   129,16-FEB-2026,Rs.122 to Rs.129,EQ,AYE,Aye Finance Limited,aye,12-FEB-2026,2026-02-09,2026-02-11,2026-02-16,Aye Finance Limited,False
+,11-FEB-2026,09-FEB-2026,   900,16-FEB-2026,Rs.857 to Rs.900,EQ,FRACTAL,Fractal Analytics Limited,fractal,12-FEB-2026,2026-02-09,2026-02-11,2026-02-16,Fractal Analytics Limited,False
+,24-FEB-2026,20-FEB-2026,    79,27-FEB-2026,Rs.75 to Rs.79,BE,GAUDIUMIVF,Gaudium IVF and Women Health Limited,gaudiumivf,25-FEB-2026,2026-02-20,2026-02-24,2026-02-27,Gaudium IVF and Women Health Limited,False
+,25-FEB-2026,23-FEB-2026,  1053,02-MAR-2026,Rs.1000 to Rs.1053,EQ,CLEANMAX,Clean Max Enviro Energy Solutions Limited,cleanmax,26-FEB-2026,2026-02-23,2026-02-25,2026-03-02,Clean Max Enviro Energy Solutions Limited,False
+,25-FEB-2026,23-FEB-2026,   104,02-MAR-2026,Rs.95 to Rs.104,BE,SRTL,Shree Ram Twistex Limited,srtl,26-FEB-2026,2026-02-23,2026-02-25,2026-03-02,Shree Ram Twistex Limited,False
+,26-FEB-2026,24-FEB-2026,   386,04-MAR-2026,Rs.367 to Rs.386,EQ,PNGSREVA,PNGS Reva Diamond Jewellery Limited,pngsreva,27-FEB-2026,2026-02-24,2026-02-26,2026-03-04,PNGS Reva Diamond Jewellery Limited,False
+,27-FEB-2026,25-FEB-2026,   227,05-MAR-2026,Rs.216 to Rs.227,EQ,OMNI,Omnitech Engineering Limited,omni,28-FEB-2026,2026-02-25,2026-02-27,2026-03-05,Omnitech Engineering Limited,False
+,06-MAR-2026,04-MAR-2026,  1352,11-MAR-2026,Rs.1287 to Rs.1352,EQ,SEDEMAC,Sedemac Mechatronics Limited,sedemac,07-MAR-2026,2026-03-04,2026-03-06,2026-03-11,Sedemac Mechatronics Limited,False
+,11-MAR-2026,09-MAR-2026,   122,19-MAR-2026,Rs.116 to Rs.122,EQ,RSL,Rajputana Stainless Limited,rsl,17-MAR-2026,2026-03-09,2026-03-11,2026-03-19,Rajputana Stainless Limited,False
+,17-MAR-2026,10-MAR-2026,   519,23-MAR-2026,Rs.494 to Rs.519,EQ,INNOVISION,Innovision Limited,innovision,18-MAR-2026,2026-03-10,2026-03-17,2026-03-23,Innovision Limited,False
+,18-MAR-2026,16-MAR-2026,   320,24-MAR-2026,Rs.304 to Rs.320,EQ,GSPCROP,GSP Crop Science Limited,gspcrop,19-MAR-2026,2026-03-16,2026-03-18,2026-03-24,GSP Crop Science Limited,False
+,24-MAR-2026,20-MAR-2026,   172,30-MAR-2026,Rs.163 to Rs.172,EQ,CMPDI,Central Mine Planning & Design Institute Limited,cmpdi,25-MAR-2026,2026-03-20,2026-03-24,2026-03-30,Central Mine Planning & Design Institute Limited,False
+,27-MAR-2026,24-MAR-2026,   395,02-APR-2026,Rs.375 to Rs.395,EQ,POWERICA,Powerica Limited,powerica,28-MAR-2026,2026-03-24,2026-03-27,2026-04-02,Powerica Limited,False
+,27-MAR-2026,24-MAR-2026,   392,02-APR-2026,Rs.372 to Rs.392,EQ,SAIPARENT,Sai Parenteral's Limited,saiparent,28-MAR-2026,2026-03-24,2026-03-27,2026-04-02,Sai Parenteral's Limited,False
+,27-MAR-2026,24-MAR-2026,   212,02-APR-2026,Rs.201 to Rs.212,EQ,AMIRCHAND,Amir Chand Jagdish Kumar (Exports) Limited,amirchand,28-MAR-2026,2026-03-24,2026-03-27,2026-04-02,Amir Chand Jagdish Kumar (Exports) Limited,False
+,13-APR-2026,09-APR-2026,   175,17-APR-2026,Rs.166 to Rs.175,BE,OMPOWER,Om Power Transmission Limited,ompower,14-APR-2026,2026-04-09,2026-04-13,2026-04-17,Om Power Transmission Limited,False
+,05-MAY-2026,30-APR-2026,   171,08-MAY-2026,Rs.162 to Rs.171,EQ,KISSHT,Onemi Technology Solutions Limited,kissht,06-MAY-2026,2026-04-30,2026-05-05,2026-05-08,Onemi Technology Solutions Limited,False
+,05-JUN-2026,03-JUN-2026,   192,10-JUN-2026,Rs.182 to Rs.192,EQ,CMRGREEN,CMR Green Technologies Limited,cmrgreen,06-JUN-2026,2026-06-03,2026-06-05,2026-06-10,CMR Green Technologies Limited,False
+,09-JUN-2026,05-JUN-2026,    45,12-JUN-2026,Rs.42 to Rs.45,BE,HEXAGON,Hexagon Nutrition Limited,hexagon,10-JUN-2026,2026-06-05,2026-06-09,2026-06-12,Hexagon Nutrition Limited,False
+,23-JUN-2026,19-JUN-2026,   152,29-JUN-2026,Rs.144 to Rs.152,EQ,TURTLEMINT,Turtlemint Fintech Solutions Limited,turtlemint,24-JUN-2026,2026-06-19,2026-06-23,2026-06-29,Turtlemint Fintech Solutions Limited,False
+,25-JUN-2026,23-JUN-2026,   808,01-JUL-2026,Rs.769 to Rs.808 ,EQ,CORDELIA,Waterways Leisure Tourism Limited,cordelia,26-JUN-2026,2026-06-23,2026-06-25,2026-07-01,Waterways Leisure Tourism Limited,False
+,25-JUN-2026,23-JUN-2026,   138,01-JUL-2026,Rs.130 to Rs.138,BE,RAMBHAJO,Advit Jewels Limited,rambhajo,26-JUN-2026,2026-06-23,2026-06-25,2026-07-01,Advit Jewels Limited,False
+,29-JUN-2026,24-JUN-2026,   113,02-JUL-2026,Rs.107 to Rs.113 ,BE,CSM,CSM Technologies Limited,csm,30-JUN-2026,2026-06-24,2026-06-29,2026-07-02,CSM Technologies Limited,False
+,01-JUL-2026,29-JUN-2026,   136,06-JUL-2026,Rs.125 to Rs.136 ,BE,AASTHA,Aastha Spintex Limited,aastha,02-JUL-2026,2026-06-29,2026-07-01,2026-07-06,Aastha Spintex Limited,False
+,03-JUL-2026,01-JUL-2026,   170,08-JUL-2026,Rs.161 to Rs.170,EQ,KNACK,Knack Packaging Limited,knack,04-JUL-2026,2026-07-01,2026-07-03,2026-07-08,Knack Packaging Limited,False
+,10-JUL-2026,08-JUL-2026,   419,15-JUL-2026,Rs.398 to Rs.419,EQ,KUSUMGAR,Kusumgar Limited,kusumgar,11-JUL-2026,2026-07-08,2026-07-10,2026-07-15,Kusumgar Limited,False
+,13-JUL-2026,09-JUL-2026,   214,16-JUL-2026,Rs.203 to Rs.214,EQ,LASERPOWER,Laser Power & Infra Limited,laserpower,14-JUL-2026,2026-07-09,2026-07-13,2026-07-16,Laser Power & Infra Limited,False
+,16-JUL-2026,14-JUL-2026,   105,21-JUL-2026,Rs.100 to Rs.105,BE,ALPINETEX,Alpine Texworld Limited,alpinetex,17-JUL-2026,2026-07-14,2026-07-16,2026-07-21,Alpine Texworld Limited,False
+,16-JUL-2026,14-JUL-2026,   574,21-JUL-2026,Rs.545 to Rs.574,EQ,SBIFUNDS,SBI Funds Management Limited,sbifunds,17-JUL-2026,2026-07-14,2026-07-16,2026-07-21,SBI Funds Management Limited,False
+,21-JUL-2026,17-JUL-2026,   424,24-JUL-2026,Rs.402 to Rs.424,EQ,CMLL,Caliber Mining and Logistics Limited,cmll,22-JUL-2026,2026-07-17,2026-07-21,2026-07-24,Caliber Mining and Logistics Limited,False
+,27-JUL-2026,23-JUL-2026,   425,30-JUL-2026,Rs.404 to Rs.425,EQ,LCL,Lohia Corp Limited,lcl,28-JUL-2026,2026-07-23,2026-07-27,2026-07-30,Lohia Corp Limited,False
+,27-JUL-2026,23-JUL-2026,   485,30-JUL-2026,Rs.461 to Rs.485,EQ,INDOMIM,INDO-MIM Limited,indomim,28-JUL-2026,2026-07-23,2026-07-27,2026-07-30,INDO-MIM Limited,False
+,27-JUL-2026,23-JUL-2026,   127,30-JUL-2026,Rs.120 to Rs.127,BE,XTRANET,Xtranet Technologies Limited,xtranet,28-JUL-2026,2026-07-23,2026-07-27,2026-07-30,Xtranet Technologies Limited,False
+,31-JUL-2026,29-JUL-2026,   590,05-AUG-2026,Rs.560 to Rs.590,EQ,MANIPALHOS,Manipal Health Enterprises Limited,manipalhos,01-AUG-2026,2026-07-29,2026-07-31,2026-08-05,Manipal Health Enterprises Limited,False
+,03-AUG-2026,30-JUL-2026,   425,06-AUG-2026,Rs.400 to Rs.425,EQ,MVELECTRO,MV Electrosystems Limited,mvelectro,04-AUG-2026,2026-07-30,2026-08-03,2026-08-06,MV Electrosystems Limited,False
+,03-AUG-2026,30-JUL-2026,   225,06-AUG-2026,Rs.214 to Rs.225,EQ,JNPR,Juniper Green Energy Limited,jnpr,04-AUG-2026,2026-07-30,2026-08-03,2026-08-06,Juniper Green Energy Limited,False
+,07-AUG-2026,05-AUG-2026,    53,12-AUG-2026,Rs.50 to Rs.53,EQ,ARDEE,Ardee Industries Limited,ardee,08-AUG-2026,2026-08-05,2026-08-07,2026-08-12,Ardee Industries Limited,False
+,11-AUG-2026,07-AUG-2026,   159,14-AUG-2026,Rs.151 to Rs.159,EQ,LEAP,Leap India Limited,leap,12-AUG-2026,2026-08-07,2026-08-11,2026-08-14,Leap India Limited,False
+,11-AUG-2026,07-AUG-2026,   212,14-AUG-2026,Rs.200 to Rs.212,EQ,TECHNOCRAF,Technocraft Ventures Limited,technocraf,12-AUG-2026,2026-08-07,2026-08-11,2026-08-14,Technocraft Ventures Limited,False
+,12-AUG-2026,10-AUG-2026,   871,17-AUG-2026,Rs.829 to Rs.871,EQ,DHOOTTRANS,Dhoot Transmission Limited,dhoottrans,13-AUG-2026,2026-08-10,2026-08-12,2026-08-17,Dhoot Transmission Limited,False
+,12-AUG-2026,10-AUG-2026,   807,17-AUG-2026,Rs.768 to Rs.807,EQ,MOLBIO,Molbio Diagnostics Limited,molbio,13-AUG-2026,2026-08-10,2026-08-12,2026-08-17,Molbio Diagnostics Limited,False
+,13-AUG-2026,11-AUG-2026,   140,18-AUG-2026,Rs.133 to Rs.140,EQ,MILKYMIST,Milky Mist Dairy Food Limited,milkymist,14-AUG-2026,2026-08-11,2026-08-13,2026-08-18,Milky Mist Dairy Food Limited,False
+,14-AUG-2026,12-AUG-2026,   285,19-AUG-2026,Rs.271 to Rs.285,EQ,BLEL,Behari Lal Engineering Limited,blel,15-AUG-2026,2026-08-12,2026-08-14,2026-08-19,Behari Lal Engineering Limited,False
+,14-AUG-2026,12-AUG-2026,    97,19-AUG-2026,Rs.92 to Rs.97,EQ,SHIPROCKET,Shiprocket Limited,shiprocket,15-AUG-2026,2026-08-12,2026-08-14,2026-08-19,Shiprocket Limited,False

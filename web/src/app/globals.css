@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Palette lifted from withexpa.ai so this sits inside the same brand system:
+   warm paper ground, near-black ink with a blue cast, vermillion accent. */
+@theme {
+  --color-paper:      oklch(0.955 0.008 84);
+  --color-paper-lift: oklch(0.985 0.006 84);
+  --color-paper-sunk: oklch(0.925 0.010 84);
+  --color-ink:        oklch(0.245 0.018 245);
+  --color-ink-soft:   oklch(0.455 0.014 245);
+  --color-ink-faint:  oklch(0.620 0.012 245);
+  --color-rule:       oklch(0.878 0.014 82);
+  --color-rule-soft:  oklch(0.915 0.010 82);
+  --color-accent:     oklch(0.556 0.169 30.5);
+  --color-pos:        oklch(0.520 0.115 155);
+  --color-neg:        oklch(0.556 0.169 30.5);
+
+  --font-sans:  var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-garamond), ui-serif, Georgia, serif;
+  --font-mono:  var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+html, body { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+
+/* Eyebrow labels: small, wide-tracked, uppercase - the reference site's
+   primary way of labelling a block without a heavy heading. */
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-ink-faint);
+  font-weight: 500;
+}
+
+.tnum { font-variant-numeric: tabular-nums; font-family: var(--font-mono); }
+
+/* Thin, quiet scrollbars - the table scrolls in both axes and chunky native
+   bars would dominate a design this light. */
+.scroll-thin::-webkit-scrollbar { width: 10px; height: 10px; }
+.scroll-thin::-webkit-scrollbar-track { background: transparent; }
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--color-rule); border-radius: 99px;
+  border: 3px solid var(--color-paper);
+}
+.scroll-thin::-webkit-scrollbar-thumb:hover { background: var(--color-ink-faint); }
+
+input[type="range"] { accent-color: var(--color-ink); }
+
+@keyframes fade-in { from { opacity: 0 } to { opacity: 1 } }
+.fade-in { animation: fade-in .25s ease both; }
